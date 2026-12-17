@@ -1,0 +1,11 @@
+# Private reference material: never committed
+references/
+
+# Generated PDFs (published as a release from CI)
+out/
+*.pdf
+
+.DS_Store
+
+# Local secrets (phone, Drive upload URL and token)
+.env.local
