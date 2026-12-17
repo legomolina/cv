@@ -18,7 +18,7 @@ My CV as code: written in [Typst](https://typst.app), compiled to PDF in Spanish
 
 ## Building locally
 
-Requires [Typst](https://github.com/typst/typst) (`brew install typst`) and `make`.
+Requires [Typst](https://github.com/typst/typst) and `make`.
 
 ```sh
 make            # builds out/cristian-molina-cv-es.pdf and out/cristian-molina-cv-en.pdf
