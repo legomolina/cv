@@ -9,3 +9,6 @@ out/
 
 # Local secrets (phone, Drive upload URL and token)
 .env.local
+
+# IDE settings
+.idea/
